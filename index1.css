@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow: scroll;
+
+}
+
+.container {
+    position: relative;
+    display: flex;
+    height: 60px;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.container:hover {
+    cursor: pointer;
+}
+
+.box {
+    color: white;
+}
+
+#box-1 {
+    position: absolute;
+    top: 20px;
+    left: 100px;
+}
+
+#box-6 {
+    position: absolute;
+    top: 20px;
+    right: 100px;
+}
+
+#Intro {
+    background-image: url(https://cdn.pixabay.com/photo/2023/05/23/14/58/food-truck-8012922_1280.jpg);
+    height: 91.3%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+#buttons {
+    display: flex;
+    gap: 40px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.containerm {
+    /* background: #edf5dc; */
+    padding-top: 40px;
+    height: 600px;
+}
+
+.container2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.container3 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-left: 100px;
+    margin-right: 100px;
+    gap: 20px;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 7px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    padding: 10px;
+
+}
+.box1:hover{
+    cursor: pointer;
+}
+.box2 {
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 7px 30px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+.box2:hover{
+    cursor: pointer;
+}
+.Au{
+    font-size: 40px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.container4{
+    height: 500px;
+    padding-top: 70px;
+    padding-left: 200px;
+    padding-right: 200px;
+    display: flex;
+    gap: 20px; ;
+}
+img{
+    height: 300px;
+    width: 400px;
+    border-radius: 10px;
+}
+.box7{
+    text-align: justify;
+}
+#ContactUs{
+    box-shadow: 0 7px 30px rgba(0, 0, 0, 0.1);
+    height: 700px;
+}
+
+.ContU{     
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+}
+.container5{
+    display: flex;
+   
+}
+.container6{
+    display: flex;
+    
+  
+}
+.Cont{
+    font-size: 50px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+.bo{
+    
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+
+}
+.box4{
+    width: 400px;
+   
+}
+.box3{
+    width: 400px;
+}
+input,select{
+    height: 30px;
+    border: 1px solid;
+    border-radius: 5px;
+    padding: 10px;
+}
+#SubR{
+    background-color: orangered;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+.cmain{
+        box-shadow: 0 7px 30px rgba(0, 0, 0, 0.1);
+
+}
+.contm2{
+    height: 200px;
+
+}
+.container8{
+    padding-top: 20px;
+    display: flex;
+    column-gap: 150px;
+    justify-content: center;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.fbox{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+}
+.foot{ 
+    padding-top:2px ;
+    display: flex;
+    justify-content: center;
+}
+#fbox-1{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+#fbox1,#fbox2 , #fbox3 {
+    width: 100px;
+    background-color: transparent;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+
+}
